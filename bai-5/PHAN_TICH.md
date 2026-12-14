@@ -4,7 +4,7 @@
 
 | Chức năng | Dữ liệu nhập (kiểu) | Kết quả in ra khi hợp lệ | Thông báo trong các bẫy |
 |---|---|---|---|
-| 1 | Số giao dịch (int) | in k giao dịch mới nhất trước, dạng "<mã> | <nội dung> | <+/-tiền>" | k lớn hơn số giao dịch: in tất cả; lịch sử rỗng: không in gì, k không phải số nguyên hoặc <= 0 in thông báo lỗi nhập |
+| 1 | Số giao dịch (int) | in k giao dịch mới nhất trước, dạng `<mã>  <nội dung>  <+/-tiền>` | k lớn hơn số giao dịch: in tất cả; lịch sử rỗng: không in gì, k không phải số nguyên hoặc <= 0 in thông báo lỗi nhập |
 | 2 | nội dung (str), số tiền (int) | Tự sinh mã, thêm vào cuối ds và in Đã ghi <mã>: <+/-tiền>đ. | Số tiền sai như 0, -0, 1.5, chữ, chỉ có dấu: `Lỗi: Số tiền phải là số nguyên khác 0 (âm là tiền ra)`; nội dung trống: `Lỗi: Nội dung không được để trống` |
 | 3 | n (int) | In bảng số phần tử | getsizeof (byte) và các mốc thay đổi dung lượng từ capacity_steps(n) | sys.getsizeof thực tế trên chính máy chạy, không phải con số chép từ đề, n không phải số nguyên hoặc ngoài 1–100 in thông báo lỗi nhập n không hợp lệ rồi quay lại menu chính. |
 | 4 | - | In bảng n | insert(0) (ms) | đọc từ cuối (ms) cho cả 3 mốc | - |
